@@ -1,6 +1,6 @@
 # TX–XRPL Bridge Relayer Releases
 
-Official relayer binaries for the TX–XRPL bridge. Download them from the [Releases](../../releases) page.
+Official relayer binaries for the TX–XRPL bridge. Download them from the [Releases](https://github.com/tokenize-x/tx-xrpl-bridge-relayer-releases/releases) page.
 
 ## Install / upgrade
 1. Download the binary for your platform and `checksums.txt` from the release.
